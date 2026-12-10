@@ -25,6 +25,7 @@ export interface Book {
   readonly html: string;
   readonly wikiPageId?: number;
   readonly googleBookId?: string;
+  readonly isWishlist: boolean;
 }
 
 async function getBooksFn(): Promise<readonly Book[]> {
@@ -73,6 +74,7 @@ async function getBooksFn(): Promise<readonly Book[]> {
       html,
       wikiPageId: attributes.wikiPageId,
       googleBookId: attributes.googleBookId,
+      isWishlist: toArray(attributes.tags).includes("Wishlist"),
     };
   });
 

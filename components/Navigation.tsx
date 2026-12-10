@@ -11,6 +11,7 @@ export function Navigation() {
       <Link href="/tag">Tags</Link>
       <Link href="/location">Locations</Link>
       <Link href="/read">Read</Link>
+      <Link href="/tbr">To Be Read</Link>
     </nav>
   );
 }

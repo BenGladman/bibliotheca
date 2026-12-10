@@ -1,4 +1,4 @@
-import { FileTextIcon } from "lucide-react";
+import { FileTextIcon, GiftIcon, LayersIcon } from "lucide-react";
 import styles from "./BookList.module.css";
 import { Link } from "./Link";
 import { TableWithSections } from "./TableWithSections";
@@ -18,10 +18,7 @@ export function BookList({ books, isAuthorPage, isYearPage, getSectionName }: Bo
       {(book) => (
         <tr key={book.title}>
           <td>
-            <Link href={book.titleUrl}>
-              <span>{book.title}</span>
-              {book.html && <FileTextIcon className={styles.icon} />}
-            </Link>
+            <Link href={book.titleUrl}>{book.title}</Link>
           </td>
 
           {isAuthorPage ? null : (
@@ -29,6 +26,16 @@ export function BookList({ books, isAuthorPage, isYearPage, getSectionName }: Bo
               <Link href={book.authorUrl}>{book.authorFullname}</Link>
             </td>
           )}
+
+          <td>
+            {book.isWishlist ? (
+              <GiftIcon className={styles.icon} />
+            ) : book.read.length === 0 ? (
+              <LayersIcon className={styles.icon} />
+            ) : book.html ? (
+              <FileTextIcon className={styles.icon} />
+            ) : null}
+          </td>
 
           {isYearPage ? null : (
             <td className="tabular-nums">

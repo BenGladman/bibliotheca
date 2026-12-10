@@ -5,7 +5,7 @@ export type Data = Awaited<ReturnType<typeof data>>;
 
 export async function data() {
   const config = useConfig();
-  const title = "Books by Author";
+  const title = "Authors";
 
   config({ title });
 
