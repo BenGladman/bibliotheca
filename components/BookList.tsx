@@ -1,4 +1,4 @@
-import { FileTextIcon, GiftIcon, LayersIcon } from "lucide-react";
+import { FileTextIcon, GiftIcon, LayersIcon, MessageCircleTextIcon } from "lucide-react";
 import styles from "./BookList.module.css";
 import { Link } from "./Link";
 import { TableWithSections } from "./TableWithSections";
@@ -33,7 +33,7 @@ export function BookList({ books, isAuthorPage, isYearPage, getSectionName }: Bo
             ) : book.read.length === 0 ? (
               <LayersIcon className={styles.icon} />
             ) : book.html ? (
-              <FileTextIcon className={styles.icon} />
+              <MessageCircleTextIcon className={styles.icon} />
             ) : null}
           </td>
 
