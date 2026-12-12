@@ -1,4 +1,4 @@
-import { FileTextIcon, GiftIcon, LayersIcon, MessageCircleTextIcon } from "lucide-react";
+import { GiftIcon, LayersIcon, MessageCircleTextIcon } from "lucide-react";
 import styles from "./BookList.module.css";
 import { Link } from "./Link";
 import { TableWithSections } from "./TableWithSections";

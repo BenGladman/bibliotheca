@@ -30,15 +30,17 @@ export function TableWithSections<T>({
 
         return (
           <tbody key={sectionName}>
-            {sectionName && (
-              <tr key={sectionName}>
+            <tr>
+              {sectionName ? (
                 <th colSpan={3} aria-label={sectionName} id={id}>
                   <a className={styles.sectionHead} href={`#${id}`}>
                     {sectionName}
                   </a>
                 </th>
-              </tr>
-            )}
+              ) : (
+                <td aria-hidden="true" />
+              )}
+            </tr>
 
             {sectionItems.map((item) => children(item))}
           </tbody>

@@ -1,17 +1,56 @@
+import {
+  BookIcon,
+  BookOpenCheckIcon,
+  CalendarIcon,
+  GiftIcon,
+  LayersIcon,
+  LibraryBigIcon,
+  MapPinIcon,
+  TagIcon,
+  UserPenIcon,
+} from "lucide-react";
 import { Link } from "./Link";
 import styles from "./Navigation.module.css";
 
 export function Navigation() {
   return (
     <nav className={styles.nav}>
-      <Link href="/author">Authors</Link>
-      <Link href="/title">Books</Link>
-      <Link href="/series">Series</Link>
-      <Link href="/published">Published</Link>
-      <Link href="/tag">Tags</Link>
-      <Link href="/location">Locations</Link>
-      <Link href="/read">Read</Link>
-      <Link href="/tbr">To Be Read</Link>
+      <Link href="/author">
+        <UserPenIcon />
+        <span>Authors</span>
+      </Link>
+      <Link href="/title">
+        <BookIcon />
+        <span>Books</span>
+      </Link>
+      <Link href="/series">
+        <LibraryBigIcon />
+        <span>Series</span>
+      </Link>
+      <Link href="/published">
+        <CalendarIcon />
+        <span>Published</span>
+      </Link>
+      <Link href="/tag">
+        <TagIcon />
+        <span>Tags</span>
+      </Link>
+      <Link href="/location">
+        <MapPinIcon />
+        <span>Locations</span>
+      </Link>
+      <Link href="/read">
+        <BookOpenCheckIcon />
+        <span>Read</span>
+      </Link>
+      <Link href="/tbr">
+        <LayersIcon />
+        <span>To Be Read</span>
+      </Link>
+      <Link href="/tag/wishlist">
+        <GiftIcon />
+        <span>Wishlist</span>
+      </Link>
     </nav>
   );
 }

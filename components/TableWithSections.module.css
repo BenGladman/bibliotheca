@@ -3,6 +3,10 @@
   margin: 0.5rem 0;
   padding: 0 0.75rem;
 
+  tr:has(td[aria-hidden="true"]) {
+    display: none;
+  }
+
   tr:nth-child(even) {
     background-color: var(--background-color-2);
   }

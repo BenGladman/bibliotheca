@@ -5,7 +5,13 @@
 
   a {
     color: var(--text-color-2);
+    display: inline-flex;
+    gap: 0.5rem;
     text-decoration: none;
     padding: 0.25rem 0;
+  }
+
+  svg {
+    width: 1rem;
   }
 }
