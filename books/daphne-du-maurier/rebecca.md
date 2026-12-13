@@ -5,6 +5,7 @@ tags: [Gothic, Crime]
 location: England
 published: 1938
 read: 2026
+favourite: 1
 wikiPageId: 1259759
 googleBookId: J6O5HzcEi4sC
 ---

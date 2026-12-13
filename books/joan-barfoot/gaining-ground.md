@@ -4,6 +4,7 @@ author: Barfoot, Joan
 location: Canada
 published: 1980
 read: 2026
+favourite: 3
 googleBookId: 0J7WEQAAQBAJ
 ---
 

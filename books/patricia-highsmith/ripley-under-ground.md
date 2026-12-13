@@ -6,6 +6,7 @@ tags: Crime
 location: [London, France]
 published: 1970
 read: 2026
+favourite: 2
 wikiPageId: 1230748
 googleBookId: SoQkFBR26H8C
 ---

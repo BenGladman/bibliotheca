@@ -5,6 +5,7 @@ tags: [Magical Realism, Historical]
 location: [India, Pakistan, Bangladesh]
 published: 1981
 read: 2023
+favourite: 2
 wikiPageId: 149689
 googleBookId: 4WL_ZrUbIPgC
 ---

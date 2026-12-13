@@ -11,7 +11,7 @@ export default function Page() {
       <Header>
         <h1>{tag}</h1>
       </Header>
-      <BookList books={books} isAuthorPage getSectionName={(b) => b.authorFullname} />
+      <BookList books={books} hideAuthor getSectionName={(b) => b.authorFullname} />
     </>
   );
 }

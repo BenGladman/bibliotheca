@@ -1,4 +1,9 @@
-.icon {
-  height: 1rem;
-  margin-bottom: -0.1rem;
+.iconcell {
+  white-space: nowrap;
+
+  svg {
+    height: 1em;
+    margin-bottom: -0.1em;
+    width: 1em;
+  }
 }

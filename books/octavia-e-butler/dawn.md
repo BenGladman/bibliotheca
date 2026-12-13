@@ -5,6 +5,7 @@ series: Xenogenesis
 published: 1987
 tags: SciFi
 read: 2023
+favourite: 2
 wikiPageId: 4212469
 googleBookId: KCa2EAAAQBAJ
 ---

@@ -5,12 +5,14 @@ import styles from "./TableWithSections.module.css";
 interface TableWithSectionsProps<T> {
   items: T[];
   getSectionName?: (item: T) => string;
+  SectionNameComponent?: React.ComponentType<{ value: string }>;
   children: (item: T) => React.ReactNode;
 }
 
 export function TableWithSections<T>({
   items,
   getSectionName,
+  SectionNameComponent,
   children,
 }: TableWithSectionsProps<T>) {
   const sections = useMemo<Array<[string, T[]]>>(() => {
@@ -34,7 +36,11 @@ export function TableWithSections<T>({
               {sectionName ? (
                 <th colSpan={3} aria-label={sectionName} id={id}>
                   <a className={styles.sectionHead} href={`#${id}`}>
-                    {sectionName}
+                    {SectionNameComponent ? (
+                      <SectionNameComponent value={sectionName} />
+                    ) : (
+                      sectionName
+                    )}
                   </a>
                 </th>
               ) : (

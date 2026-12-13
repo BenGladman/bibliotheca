@@ -5,6 +5,7 @@ published: 1936
 tags: [Gothic, Historical]
 location: England
 read: 2026
+favourite: 1
 wikiPageId: 3291764
 googleBookId: eqSUzwEACAAJ
 ---

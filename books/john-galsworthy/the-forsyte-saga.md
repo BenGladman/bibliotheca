@@ -6,6 +6,7 @@ series: The Forsyte Chronicles
 location: London
 published: 1922
 read: 2022
+favourite: 2
 wikiPageId: 60215
 googleBookId: NygwCLTBG3sC
 ---

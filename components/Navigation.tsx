@@ -3,6 +3,7 @@ import {
   BookOpenCheckIcon,
   CalendarIcon,
   GiftIcon,
+  HeartIcon,
   LayersIcon,
   LibraryBigIcon,
   MapPinIcon,
@@ -42,6 +43,10 @@ export function Navigation() {
       <Link href="/read">
         <BookOpenCheckIcon />
         <span>Read</span>
+      </Link>
+      <Link href="/favourites">
+        <HeartIcon />
+        <span>Favourites</span>
       </Link>
       <Link href="/tbr">
         <LayersIcon />

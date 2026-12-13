@@ -5,6 +5,7 @@ published: 1979
 tags: [Fantasy, Slavery, Historical]
 location: America
 read: 2024
+favourite: 3
 wikiPageId: 4272994
 googleBookId: Ip88PgAACAAJ
 ---

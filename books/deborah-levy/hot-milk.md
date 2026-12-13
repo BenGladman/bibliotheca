@@ -4,6 +4,7 @@ author: Levi, Deborah
 location: Spain
 published: 2016
 read: 2026
+favourite: 3
 wikiPageId: 51185663
 googleBookId: XgPyDAEACAAJ
 ---

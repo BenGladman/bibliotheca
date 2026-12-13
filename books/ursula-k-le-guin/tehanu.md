@@ -5,6 +5,7 @@ series: Earthsea
 published: 1990
 tags: Fantasy
 read: 2026
+favourite: 3
 wikiPageId: 350754
 googleBookId: NJ8AVsov4dEC
 ---

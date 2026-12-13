@@ -14,7 +14,7 @@ export default function Page() {
           <Link href={books[0].authorUrl}>{books[0].authorFullname}</Link>
         </h3>
       </Header>
-      <BookList books={books} isAuthorPage />
+      <BookList books={books} hideAuthor />
     </>
   );
 }

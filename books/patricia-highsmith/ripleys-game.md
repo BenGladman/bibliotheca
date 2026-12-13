@@ -6,6 +6,7 @@ tags: Crime
 location: [France, Germany]
 published: 1974
 read: 2026
+favourite: 1
 wikiPageId: 318747
 ---
 

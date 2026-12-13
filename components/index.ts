@@ -1,4 +1,5 @@
 export * from "./BookList";
+export * from "./FavouriteIcon";
 export * from "./Header";
 export * from "./Link";
 export * from "./Logo";

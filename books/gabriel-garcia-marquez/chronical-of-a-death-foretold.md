@@ -5,6 +5,7 @@ published: 1981
 tags: Crime
 location: Colombia
 read: 2026
+favourite: 1
 wikiPageId: 664682
 googleBookId: jiCVAgAAQBAJ
 ---

@@ -1,5 +1,5 @@
 import { useData } from "vike-react/useData";
-import { Header, Link, Quote } from "#components";
+import { FavouriteIcon, Header, Link, Quote } from "#components";
 import { urlCase } from "#util";
 import styles from "./Page.module.css";
 
@@ -22,6 +22,12 @@ export default function Page() {
           </Link>
           <span>)</span>
         </h3>
+
+        {book.favourite && (
+          <span className={styles.favourite}>
+            <FavouriteIcon value={book.favourite} />
+          </span>
+        )}
 
         <dl className={styles.dl}>
           {book.seriesUrl && (

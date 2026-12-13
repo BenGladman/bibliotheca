@@ -12,7 +12,7 @@ export default function Page() {
         <h1>{books[0].decadeDescription}</h1>
       </Header>
 
-      <BookList books={books} isYearPage getSectionName={(b) => `${b.published}`} />
+      <BookList books={books} hideYear getSectionName={(b) => `${b.published}`} />
     </>
   );
 }

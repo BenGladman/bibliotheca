@@ -22,6 +22,7 @@ export interface Book {
   readonly tags: Array<{ tag: string; url: string }>;
   readonly locations: Array<{ location: string; url: string }>;
   readonly read: Array<{ year: number; description: string; url: string }>;
+  readonly favourite?: number;
   readonly html: string;
   readonly wikiPageId?: number;
   readonly googleBookId?: string;
@@ -71,6 +72,7 @@ async function getBooksFn(): Promise<readonly Book[]> {
         description: `Read in ${year}`,
         url: `/read/${year}`,
       })),
+      favourite: attributes.favourite,
       html,
       wikiPageId: attributes.wikiPageId,
       googleBookId: attributes.googleBookId,

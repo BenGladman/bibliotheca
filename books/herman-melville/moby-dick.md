@@ -5,6 +5,7 @@ author: Melville, Herman
 location: America
 published: 1851
 read: 2025
+favourite: 2
 wikiPageId: 19859
 googleBookId: k_CiCj_ZEtsC
 ---

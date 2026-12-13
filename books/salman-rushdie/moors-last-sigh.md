@@ -5,6 +5,7 @@ tags: Magical Realism
 location: [India, Spain]
 published: 1995
 read: 2024
+favourite: 3
 wikiPageId: 1067458
 googleBookId: jUXi1uo9CQsC
 ---

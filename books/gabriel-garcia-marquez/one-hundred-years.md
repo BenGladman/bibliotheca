@@ -5,6 +5,7 @@ published: 1967
 tags: Magical Realism
 location: Colombia
 read: 2024
+favourite: 2
 wikiPageId: 654705
 googleBookId: ED36QQAACAAJ
 ---
