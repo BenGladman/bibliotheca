@@ -44,9 +44,7 @@ export default function Page() {
               <dt>Tags</dt>
               {book.tags.map((tag) => (
                 <dd key={tag.tag}>
-                  <Link href={tag.url} hash={urlCase(book.authorFullname)}>
-                    {tag.tag}
-                  </Link>
+                  <Link href={tag.url}>{tag.tag}</Link>
                 </dd>
               ))}
             </div>
@@ -57,9 +55,7 @@ export default function Page() {
               <dt>Location</dt>
               {book.locations.map((location) => (
                 <dd key={location.location}>
-                  <Link href={location.url} hash={urlCase(book.authorFullname)}>
-                    {location.location}
-                  </Link>
+                  <Link href={location.url}>{location.location}</Link>
                 </dd>
               ))}
             </div>

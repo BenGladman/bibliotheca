@@ -16,10 +16,10 @@ export default function Page() {
         {(item) => (
           <tr key={item.series}>
             <td>
-              <Link href={item.seriesUrl}>{item.series}</Link>
+              <Link href={item.authorUrl}>{item.authorFullname}</Link>
             </td>
             <td>
-              <Link href={item.authorUrl}>{item.authorFullname}</Link>
+              <Link href={item.seriesUrl}>{item.series}</Link>
             </td>
             <td className="text-right tabular-nums">{item.count}</td>
           </tr>

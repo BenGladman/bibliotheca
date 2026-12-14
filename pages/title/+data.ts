@@ -9,10 +9,7 @@ export async function data() {
   config({ title });
 
   const allBooks = await getBooks();
-
-  const booksMap = new Map(allBooks.map((b) => [b.titleUrl, b]));
-
-  const books = [...booksMap.values()];
+  const books = allBooks.toSorted((a, b) => a.titleSort.localeCompare(b.titleSort));
 
   return { title, books };
 }

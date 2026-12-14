@@ -31,15 +31,15 @@ export function BookList({
     >
       {(book) => (
         <tr key={book.title}>
-          <td>
-            <Link href={book.titleUrl}>{book.title}</Link>
-          </td>
-
           {hideAuthor ? null : (
             <td>
               <Link href={book.authorUrl}>{book.authorFullname}</Link>
             </td>
           )}
+
+          <td>
+            <Link href={book.titleUrl}>{book.title}</Link>
+          </td>
 
           <td className={styles.iconcell}>
             {book.isWishlist ? (

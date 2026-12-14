@@ -5,17 +5,16 @@ export type Data = Awaited<ReturnType<typeof data>>;
 
 export async function data() {
   const config = useConfig();
-  const title = "Authors";
+  const title = "Books by Author";
 
   config({ title });
 
-  const books = await getBooks();
+  const books = (await getBooks()).toSorted((a, b) => {
+    if (a.authorSort === b.authorSort) {
+      return a.published - b.published;
+    }
+    return a.authorSort.localeCompare(b.authorSort);
+  });
 
-  const authors = Map.groupBy(books, (b) => b.authorUrl)
-    .values()
-    .map((value) => ({ ...value[0], count: value.length }))
-    .toArray()
-    .sort((a, b) => a.authorSort.localeCompare(b.authorSort));
-
-  return { title, authors };
+  return { title, books };
 }

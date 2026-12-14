@@ -1,6 +1,8 @@
 import {
   BookIcon,
   BookOpenCheckIcon,
+  BookTypeIcon,
+  BookUserIcon,
   CalendarIcon,
   GiftIcon,
   HeartIcon,
@@ -17,12 +19,12 @@ export function Navigation() {
   return (
     <nav className={styles.nav}>
       <Link href="/author">
-        <UserPenIcon />
-        <span>Authors</span>
+        <BookUserIcon />
+        <span>By Author</span>
       </Link>
       <Link href="/title">
-        <BookIcon />
-        <span>Books</span>
+        <BookTypeIcon />
+        <span>By Title</span>
       </Link>
       <Link href="/series">
         <LibraryBigIcon />

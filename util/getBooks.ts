@@ -84,7 +84,12 @@ async function getBooksFn(): Promise<readonly Book[]> {
 
   checkDuplicateTitleUrls(books);
 
-  books.sort((a, b) => a.titleSort.localeCompare(b.titleSort));
+  books.sort((a, b) => {
+    if (a.authorSort === b.authorSort) {
+      return a.published - b.published;
+    }
+    return a.authorSort.localeCompare(b.authorSort);
+  });
 
   return books;
 }
