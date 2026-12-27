@@ -16,10 +16,14 @@ export async function data(pageContext: PageContextServer) {
     throw render(404);
   }
 
-  const tag = filteredBooks[0].tags.find((t) => t.url === pageContext.urlPathname)?.tag;
+  const tag = filteredBooks[0].tags.find((t) => t.url === pageContext.urlPathname);
+
+  if (!tag) {
+    throw render(404);
+  }
 
   config({
-    title: `${tag}`,
+    title: tag.tag,
   });
 
   return { tag, books: filteredBooks };

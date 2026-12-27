@@ -18,12 +18,14 @@ export async function data(pageContext: PageContextServer) {
     throw render(404);
   }
 
-  const location = filteredBooks[0].locations.find(
-    (t) => t.url === pageContext.urlPathname,
-  )?.location;
+  const location = filteredBooks[0].locations.find((t) => t.url === pageContext.urlPathname);
+
+  if (!location) {
+    throw render(404);
+  }
 
   config({
-    title: `${location}`,
+    title: `${location.location}`,
   });
 
   return { location, books: filteredBooks };

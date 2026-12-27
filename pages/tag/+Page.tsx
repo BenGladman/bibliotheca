@@ -1,5 +1,6 @@
 import { useData } from "vike-react/useData";
 import { Header, Link, TableWithSections } from "#components";
+import { viewTransitionStyle } from "#util";
 
 import type { Data } from "./+data.js";
 
@@ -14,7 +15,7 @@ export default function Page() {
 
       <TableWithSections items={tags}>
         {(item) => (
-          <tr key={item.tag}>
+          <tr key={item.tag} {...viewTransitionStyle(item.url)}>
             <td>
               <Link href={item.url}>{item.tag}</Link>
             </td>

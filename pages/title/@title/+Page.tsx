@@ -1,6 +1,6 @@
 import { useData } from "vike-react/useData";
 import { FavouriteIcon, Header, Link, Quote } from "#components";
-import { urlCase } from "#util";
+import { viewTransitionStyle } from "#util";
 import styles from "./Page.module.css";
 
 import type { Data } from "./+data.js";
@@ -11,17 +11,19 @@ export default function Page() {
   return (
     <>
       <Header>
-        <h1>{book.title}</h1>
-        {book.subTitle && <h2>{book.subTitle}</h2>}
+        <div {...viewTransitionStyle(book.titleUrl)}>
+          <h1>{book.title}</h1>
+          {book.subTitle && <h2>{book.subTitle}</h2>}
 
-        <h3>
-          <Link href={book.authorUrl}>{book.authorFullname}</Link>
-          <span> (</span>
-          <Link href={book.decadeUrl} hash={book.published}>
-            {book.published}
-          </Link>
-          <span>)</span>
-        </h3>
+          <h3>
+            <Link href={book.authorUrl}>{book.authorFullname}</Link>
+            <span> (</span>
+            <Link href={book.decadeUrl} hash={book.published}>
+              {book.published}
+            </Link>
+            <span>)</span>
+          </h3>
+        </div>
 
         {book.favourite && (
           <span className={styles.favourite}>

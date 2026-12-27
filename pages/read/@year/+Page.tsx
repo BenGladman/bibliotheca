@@ -1,15 +1,16 @@
 import { useData } from "vike-react/useData";
 import { BookList, Header } from "#components";
+import { viewTransitionStyle } from "#util";
 
 import type { Data } from "./+data.js";
 
 export default function Page() {
-  const { readDescription, books } = useData<Data>();
+  const { read, books } = useData<Data>();
 
   return (
     <>
       <Header>
-        <h1>{readDescription}</h1>
+        <h1 {...viewTransitionStyle(read.url)}>{read.description}</h1>
       </Header>
       <BookList books={books} />
     </>

@@ -36,6 +36,8 @@
   padding: 1rem;
   position: sticky;
   top: 0;
+  view-transition-name: logo;
+  z-index: 1;
 
   @media (width <= 40rem) {
     display: block;

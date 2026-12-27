@@ -1,10 +1,9 @@
 import { GiftIcon, LayersIcon, MessageCircleTextIcon } from "lucide-react";
+import { viewTransitionStyle, type Book } from "#util";
 import styles from "./BookList.module.css";
 import { FavouriteIcon } from "./FavouriteIcon";
 import { Link } from "./Link";
 import { TableWithSections } from "./TableWithSections";
-
-import type { Book } from "#util";
 
 interface BookListProps {
   books: Book[];
@@ -30,7 +29,7 @@ export function BookList({
       SectionNameComponent={SectionNameComponent}
     >
       {(book) => (
-        <tr key={book.title}>
+        <tr key={book.title} {...viewTransitionStyle(book.titleUrl)}>
           {hideAuthor ? null : (
             <td>
               <Link href={book.authorUrl}>{book.authorFullname}</Link>

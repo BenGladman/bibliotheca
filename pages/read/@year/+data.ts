@@ -16,13 +16,15 @@ export async function data(pageContext: PageContextServer) {
     throw render(404);
   }
 
-  const readDescription = filteredBooks[0].read.find(
-    (t) => t.url === pageContext.urlPathname,
-  )?.description;
+  const read = filteredBooks[0].read.find((t) => t.url === pageContext.urlPathname);
+
+  if (!read) {
+    throw render(404);
+  }
 
   config({
-    title: readDescription,
+    title: read.description,
   });
 
-  return { readDescription, books: filteredBooks };
+  return { read, books: filteredBooks };
 }
