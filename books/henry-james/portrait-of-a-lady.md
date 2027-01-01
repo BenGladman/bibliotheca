@@ -10,7 +10,7 @@ wikiPageId: 603551
 googleBookId: 6z41AwAAQBAJ
 ---
 
-James has a meandering writing style. It takes some practice but I felt my comprehension of the multi-subclause sentences was getting okay at by about half way through. The book starts off a little slowly, a bunch of people rich enough to not need jobs conversing extremely politely (at least superficially) with each other. Often they seem to be holding something back, not at all subtly. The one character with a job, Henrietta, is quite refreshing because she speaks directly and to the point.
+James has a meandering writing style. It takes some practice but I felt my comprehension of the multi-subclause sentences and huge paragraphs was getting okay at by about half way through. The book starts off a little slowly, a bunch of people rich enough to not need jobs conversing extremely politely (at least superficially) with each other. Often they seem to be holding something back, not at all subtly. The one character with a job, Henrietta, is quite refreshing because she speaks directly and to the point.
 
 Some way through the book, there is a time hop of about three years where we discover that the main protagonist, Isabel, has got married to one of her suitors, Osmond. It’s not clear why she agreed to that, as she has been quite protective of her independence and single life previously. But the action hots up after this, because Osmond is a terrible husband. The rest of the book is mainly Isabel pretending everything is dandy and her friends trying to help her.
 
